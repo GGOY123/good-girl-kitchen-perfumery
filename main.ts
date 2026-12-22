@@ -9,9 +9,14 @@
 // beginner mixing/maceration order, curing time, patch test;
 // (5) clarity, no vague measures.
 // Mechanism: base-first weighing order matching the labelled
-// pyramid, carrier named explicitly as not a scent note, and
-// cosmetic-grade fragrance oils so the proportions and safety
-// steps are beginner-believable. It won three independent
+// pyramid, so a beginner weighs in the order the scent is
+// built. The carrier is named explicitly as not a scent note
+// because the judge's first criterion bans invented notes —
+// perfumer's alcohol is the solvent that carries the seven
+// listed notes, not an eighth one. Cosmetic-grade fragrance
+// oils (pre-diluted) keep the proportions and safety steps
+// beginner-believable and avoid pure bitter-almond oil, which
+// no beginner should handle. It won three independent
 // shuffled scorings (24/25/24 of 25, ranks 1/1/1) against three
 // other mechanism families plus saturated equal-grams/drops
 // rivals.
